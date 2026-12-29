@@ -51,11 +51,11 @@ public class Crime {
     public String getStatus() { return status; }
     public void setStatus(String status) { this.status = status; }
 
-    public Integer getxCoordinate() { return xCoordinate; }
-    public void setxCoordinate(Integer xCoordinate) { this.xCoordinate = xCoordinate; }
+    public Integer getXCoordinate() { return xCoordinate; }
+    public void setXCoordinate(Integer xCoordinate) { this.xCoordinate = xCoordinate; }
 
-    public Integer getyCoordinate() { return yCoordinate; }
-    public void setyCoordinate(Integer yCoordinate) { this.yCoordinate = yCoordinate; }
+    public Integer getYCoordinate() { return yCoordinate; }
+    public void setYCoordinate(Integer yCoordinate) { this.yCoordinate = yCoordinate; }
 
     @Override
     public String toString() {
