@@ -1,6 +1,7 @@
 package edu.gui.admin;
 
 import edu.gui.LoginWindow;
+import edu.gui.crimes.CrimeWindow;
 import edu.gui.records.AddCriminalWindow;
 import edu.gui.records.EditRecordsWindow;
 import edu.gui.records.ViewAllRecordsWindow;
@@ -50,7 +51,8 @@ public class MainMenuWindow extends JFrame {
 
         addButton(buttonPanel, "View All Criminal Records",
                 e -> new ViewAllRecordsWindow().setVisible(true));
-        addButton(buttonPanel, "View All Crime Records", e -> uskoro());
+        addButton(buttonPanel, "View All Crime Records",
+                e -> new CrimeWindow(role).setVisible(true));
         addButton(buttonPanel, "View All Complaints", e -> uskoro());
         addButton(buttonPanel, "View All Charge Sheets", e -> uskoro());
         addButton(buttonPanel, "View All Prisoners", e -> uskoro());
@@ -59,7 +61,8 @@ public class MainMenuWindow extends JFrame {
         if (role.equalsIgnoreCase("Admin")) {
             addButton(buttonPanel, "Add/Remove Users",
                     e -> new AddRemoveUserWindow(username).setVisible(true));
-            addButton(buttonPanel, "Assign Roles & Activate Users", e -> uskoro());
+            addButton(buttonPanel, "Assign Roles & Activate Users",
+                    e -> new AssignRoleWindow().setVisible(true));
             addButton(buttonPanel, "Add Criminal Record",
                     e -> new AddCriminalWindow().setVisible(true));
         }
